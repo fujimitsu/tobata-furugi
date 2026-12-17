@@ -1026,6 +1026,45 @@
       .cards { display: grid; grid-template-columns: 1.6fr 1fr; gap: 40px; align-items: center; padding: 40px 48px; }
       .cards-price { flex-direction: column; align-items: center; gap: 4px; margin-top: 0; padding: 26px 14px; }
     }
+
+    /* 2026-12 追加分 */
+    .motto { display: grid; gap: 24px; align-items: center; }
+    .motto figure img { width: 100%; max-width: 270px; margin: 0 auto; border-radius: 4px; box-shadow: 6px 6px 0 var(--navy); }
+    .motto-en { font-family: var(--display); font-size: clamp(2.6rem, 11vw, 4.2rem); line-height: 1.04; letter-spacing: 0.04em; color: var(--navy); margin: 0 0 16px; }
+    .motto-en span { color: var(--red); }
+    .grid3 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 12px; }
+    .grid3 figure:first-child { grid-column: 1 / -1; }
+    .grid3 img { width: 100%; border-radius: 4px; }
+    .grid3 figcaption, .strip figcaption { margin-top: 6px; font-size: 0.8rem; color: var(--sub); letter-spacing: 0.08em; }
+    .strip { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; list-style: none; margin: 18px -20px 0; padding: 0 20px 14px; scrollbar-width: thin; scrollbar-color: var(--navy) transparent; }
+    .strip li { flex: 0 0 78%; scroll-snap-align: start; }
+    .strip img { width: 100%; border-radius: 4px; }
+    .strip figcaption b { display: block; font-family: var(--display); font-weight: 400; font-size: 1.15rem; letter-spacing: 0.12em; color: var(--navy); }
+    .hint { margin: 6px 0 0; font-size: 0.8rem; color: var(--sub); }
+    .tall img { width: 100%; max-width: 380px; margin: 0 auto; }
+    .tall figcaption { text-align: center; }
+    .photos2 { display: grid; gap: 14px; }
+    .cards-side { display: grid; gap: 18px; }
+    .cards-photo img { width: 100%; max-width: 300px; margin: 18px auto 0; border-radius: 4px; border: 1.5px solid var(--ink); }
+    .cards-photo figcaption { margin-top: 6px; font-size: 0.75rem; color: var(--sub); text-align: center; }
+    @media (min-width: 760px) {
+      .motto { grid-template-columns: 1fr 1.3fr; gap: 48px; }
+      .motto figure img { max-width: 340px; }
+      .grid3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .grid3 figure:first-child { grid-column: auto; }
+      .strip li { flex-basis: 42%; }
+    }
+    @media (min-width: 1000px) {
+      .strip { margin: 22px 0 0; padding: 0 0 16px; }
+      .strip li { flex-basis: 31%; }
+      .cards { grid-template-columns: 1.4fr 1fr; }
+      .cards-photo img { margin-top: 0; max-width: 260px; }
+    }
+    .pc-br { display: none; }
+    @media (min-width: 760px) {
+      .hero .lead { max-width: 40em; }
+      .pc-br { display: inline; }
+    }
   </style>
 </head>
 
@@ -1041,7 +1080,7 @@
   <header class="hero">
     <p class="est">EST. 2026 — KITAKYUSHU</p>
     <h1><span class="en">TOBATA</span><span class="ja">無人古着店</span></h1>
-    <p class="lead">北九州市戸畑区、JR九工大前駅から徒歩6分の古着屋です。店員はいません。好きな時間に、気がすむまでゆっくり選んでください。</p>
+    <p class="lead">北九州市戸畑区、JR九工大前駅から徒歩6分の古着屋です。<br class="pc-br">店員はいません。好きな時間に、気がすむまでゆっくり選んでください。</p>
     <div class="stamp" aria-label="24時間365日営業"><b>24H</b><small>OPEN<br>365 DAYS</small></div>
   </header>
 
@@ -1058,6 +1097,14 @@
       <li><b>FITTING</b>試着室あり</li>
       <li class="t-card"><b>CARD VENDING</b>ポケカのオリパ自販機</li>
     </ul>
+
+    <section class="motto">
+      <figure><img src="assets/window-sign.webp" alt="店の窓の黒板。「WELCOME TOBATA VINTAGE CLOTHING / NO STAFF NO PRESSURE JUST ENJOY / 24H OPEN」と書かれている" width="800" height="1066" loading="lazy"></figure>
+      <div>
+        <p class="motto-en">NO STAFF.<br>NO PRESSURE.<br><span>JUST ENJOY.</span></p>
+        <p>店の窓に掲げている言葉です。店員がいないので、声をかけられることも、急かされることもありません。気になった服は何度でも手に取って、試着室で合わせてみてください。</p>
+      </div>
+    </section>
 
     <section>
       <h2 class="head"><span class="en">SHOP INFO</span><span class="ja">店舗情報</span></h2>
@@ -1130,6 +1177,24 @@
           <figcaption>帽子・ネクタイ・小物</figcaption>
         </figure>
       </div>
+      <div class="grid3">
+        <figure><img src="assets/corner-500.webp" alt="「お買い得 ALL¥500 コーナー」の看板と、服が入ったワゴン" width="900" height="675" loading="lazy"><figcaption>500円均一コーナー</figcaption></figure>
+        <figure><img src="assets/rack-jackets.webp" alt="チェックのジャケットや柄シャツ、ニットが並んだラック" width="900" height="675" loading="lazy"><figcaption>ジャケット・シャツ・ニット</figcaption></figure>
+        <figure><img src="assets/rack-white.webp" alt="白いTシャツから色物へ、色の順に並んだラック" width="900" height="675" loading="lazy"><figcaption>Tシャツ（色の順に並べています）</figcaption></figure>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="head"><span class="en">INSIDE</span><span class="ja">店内のようす</span></h2>
+      <p>壁にはブリキの看板、天井にはヘリコプター。服を選びながら、店の中も見て回ってください。</p>
+      <ul class="strip">
+        <li><figure><img src="assets/inside-racks.webp" alt="壁沿いのラックにスウェットやシャツがずらりと並んだ店内" width="900" height="675" loading="lazy"><figcaption>壁一面のラック</figcaption></figure></li>
+        <li><figure><img src="assets/inside-back.webp" alt="左右のラックの奥に、ネクタイを掛けたコーナーがある" width="900" height="675" loading="lazy"><figcaption>奥のネクタイコーナー</figcaption></figure></li>
+        <li><figure><img src="assets/inside-register.webp" alt="レジ、メッセージボード、自販機が並ぶ店の一角" width="900" height="675" loading="lazy"><figcaption>レジのまわり</figcaption></figure></li>
+        <li><figure><img src="assets/inside-heli.webp" alt="天井からつり下げたヘリコプターの模型" width="900" height="675" loading="lazy"><figcaption>天井のヘリコプター</figcaption></figure></li>
+        <li><figure><img src="assets/inside-neon.webp" alt="窓辺に飾ったぬいぐるみと、虹色の「open」のネオン" width="900" height="675" loading="lazy"><figcaption>窓の「open」ネオン</figcaption></figure></li>
+      </ul>
+      <p class="hint">→ 横にスクロールできます</p>
     </section>
 
     <section class="cards">
@@ -1142,7 +1207,20 @@
           <li>不定期で、特別なオリパを出すことがあります。出すときは<a href="https://www.instagram.com/tobata_mujin_used/">Instagram</a>と<a href="https://x.com/tobata_mujin_us">X</a>でお知らせします。</li>
         </ul>
       </div>
-      <div class="cards-price"><span>1口</span><b>¥200–900</b></div>
+      <div class="cards-side">
+        <figure class="cards-photo"><img src="assets/card-vending.webp" alt="店内に置いているオリパの自販機" width="800" height="1066" loading="lazy"><figcaption>店内の自販機（ポスターはぼかしています）</figcaption></figure>
+        <div class="cards-price"><span>1口</span><b>¥200–900</b></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="split">
+        <div>
+          <h2 class="head"><span class="en">MESSAGE BOARD</span><span class="ja">無人だけど、無言じゃない。</span></h2>
+          <p>レジの横に、店主へのメッセージボードがあります。欲しい商品、楽しいアイデア、ご意見・ご要望など、なんでも自由に書いて貼ってください。メモ用紙とペンはボードの下にあります。</p>
+        </div>
+        <figure class="photo tall"><img src="assets/message-board.webp" alt="「無人だけど、無言じゃない。」の掲示と、お客さんのメモが貼られたコルクボード" width="800" height="1066" loading="lazy"><figcaption>メッセージボード（メモはぼかしています）</figcaption></figure>
+      </div>
     </section>
 
     <section>
@@ -1173,11 +1251,14 @@
             <div>袋は、買った服の分を無料でお使いください。</div>
           </li>
         </ol>
-        <figure class="photo">
-          <img src="assets/fitting-room.webp" alt="FITTING ROOM の看板と、カーテン付きの試着室" width="900" height="675"
-            loading="lazy">
-          <figcaption>試着室</figcaption>
-        </figure>
+        <div class="photos2">
+          <figure class="photo"><img src="assets/register.webp" alt="バーコードリーダーと画面のあるレジ台。横に袋が掛けてある" width="900" height="675" loading="lazy"><figcaption>レジ</figcaption></figure>
+          <figure class="photo">
+            <img src="assets/fitting-room.webp" alt="FITTING ROOM の看板と、カーテン付きの試着室" width="900" height="675"
+              loading="lazy">
+            <figcaption>試着室</figcaption>
+          </figure>
+        </div>
       </div>
     </section>
 
@@ -1189,6 +1270,18 @@
         <li>店内には防犯カメラを設置しています。</li>
         <li>困ったときは、店内に掲示しているお問い合わせ用のLINEからご連絡ください。</li>
       </ul>
+    </section>
+
+    <section>
+      <h2 class="head"><span class="en">OUR STORY</span><span class="ja">開店までの記録</span></h2>
+      <p>無人の古着屋だった店舗を居抜きで引き継ぎました。棚の一部はそのまま使い、内装と看板を新しくして、2026年10月にオープンしました。</p>
+      <ul class="strip">
+        <li><figure><img src="assets/story-1-before.webp" alt="前の店の看板を外した状態の外観" width="900" height="675" loading="lazy"><figcaption><b>01 BEFORE</b>前の看板を外したところ</figcaption></figure></li>
+        <li><figure><img src="assets/story-2-interior.webp" alt="内装を手直ししている途中の店内" width="900" height="675" loading="lazy"><figcaption><b>02 INTERIOR</b>内装の手直し</figcaption></figure></li>
+        <li><figure><img src="assets/story-4-sign.webp" alt="はしごに登って「TOBATA 無人古着店」の看板を取り付けているところ" width="900" height="675" loading="lazy"><figcaption><b>03 SIGN</b>看板の取り付け</figcaption></figure></li>
+        <li><figure><img src="assets/story-5-open.webp" alt="看板が付いた昼間の戸畑無人古着店" width="900" height="675" loading="lazy"><figcaption><b>04 OPEN</b>2026年10月オープン</figcaption></figure></li>
+      </ul>
+      <p class="hint">→ 横にスクロールできます</p>
     </section>
 
     <section class="faq faq-wrap">
