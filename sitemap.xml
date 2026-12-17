@@ -1,7 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://fujimitsu.github.io/tobata-furugi/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image><image:loc>https://fujimitsu.github.io/tobata-furugi/assets/shop-front.webp</image:loc></image:image>
+    <image:image><image:loc>https://fujimitsu.github.io/tobata-furugi/assets/shop-night.webp</image:loc></image:image>
+    <image:image><image:loc>https://fujimitsu.github.io/tobata-furugi/assets/window-sign.webp</image:loc></image:image>
+    <image:image><image:loc>https://fujimitsu.github.io/tobata-furugi/assets/shop-inside.webp</image:loc></image:image>
+    <image:image><image:loc>https://fujimitsu.github.io/tobata-furugi/assets/inside-racks.webp</image:loc></image:image>
+    <image:image><image:loc>https://fujimitsu.github.io/tobata-furugi/assets/corner-500.webp</image:loc></image:image>
+    <image:image><image:loc>https://fujimitsu.github.io/tobata-furugi/assets/fitting-room.webp</image:loc></image:image>
+    <image:image><image:loc>https://fujimitsu.github.io/tobata-furugi/assets/story-5-open.webp</image:loc></image:image>
   </url>
 </urlset>
