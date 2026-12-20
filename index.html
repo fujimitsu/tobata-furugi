@@ -38,7 +38,6 @@
     "@type": "ClothingStore",
     "@id": "https://fujimitsu.github.io/tobata-furugi/#store",
     "name": "戸畑無人古着店",
-    "alternateName": ["TOBATA 無人古着店", "戸畑 無人古着店"],
     "url": "https://fujimitsu.github.io/tobata-furugi/",
     "image": [
       "https://fujimitsu.github.io/tobata-furugi/assets/og-image.jpg",
@@ -179,12 +178,13 @@
     }
 
     .hero h1 {
-      margin: 6px 0 0;
+      margin: 0;
       line-height: 1;
     }
 
-    .hero h1 .en {
-      display: block;
+    .hero .en {
+      margin: 6px 0 0;
+      line-height: 1;
       font-family: var(--display);
       font-weight: 400;
       font-size: clamp(4.6rem, 22vw, 9.5rem);
@@ -927,7 +927,7 @@
         padding: 72px 32px 230px;
       }
 
-      .hero h1 .en {
+      .hero .en {
         font-size: 11rem;
       }
 
@@ -1097,7 +1097,9 @@
 
   <header class="hero">
     <p class="est">EST. 2026 — KITAKYUSHU</p>
-    <h1><span class="en">TOBATA</span><span class="ja">無人古着店</span></h1>
+    <!-- TOBATA は飾り。正式な店名は「戸畑無人古着店」なので、見出し (h1) には入れない -->
+    <p class="en" aria-hidden="true">TOBATA</p>
+    <h1><span class="ja">戸畑無人古着店</span></h1>
     <p class="lead">北九州市戸畑区、JR九工大前駅から徒歩6分の古着屋です。<br class="pc-br">店員はいません。好きな時間に、気がすむまでゆっくり選んでください。</p>
     <div class="stamp" aria-label="24時間365日営業"><b>24H</b><small>OPEN<br>365 DAYS</small></div>
   </header>
@@ -1160,7 +1162,7 @@
           <iframe
             src="https://www.google.com/maps/embed?origin=mfe&amp;pb=!1m3!2m1!1z56aP5bKh55yM5YyX5Lmd5bee5biC5oi455WR5Yy65Lit5Y6f6KW_MS0yLTI5!6i17"
             title="戸畑無人古着店の地図" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
-          <span class="map-label" aria-hidden="true">TOBATA 無人古着店</span>
+          <span class="map-label" aria-hidden="true">戸畑無人古着店</span>
         </div>
       </div>
     </section>
@@ -1335,7 +1337,8 @@
     </section>
 
     <section>
-      <div class="app">
+      <!-- data-nosnippet: 検索結果の説明文に、店ではなくアプリの説明が使われるのを防ぐ -->
+      <div class="app" data-nosnippet>
         <div>
           <p class="label">MADE BY THE OWNER</p>
           <h2>店主が作った古着の相場アプリ</h2>
@@ -1359,7 +1362,7 @@
   </main>
 
   <footer>
-    <div class="logo">TOBATA<small>無人古着店</small></div>
+    <div class="logo"><span aria-hidden="true">TOBATA</span><small>戸畑無人古着店</small></div>
     <nav aria-label="SNS">
       <a href="https://www.instagram.com/tobata_mujin_used/">INSTAGRAM</a>
       <a href="https://www.tiktok.com/@tobata_mujin_used">TIKTOK</a>
